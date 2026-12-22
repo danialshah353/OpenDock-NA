@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "For the parent framework, cite the published OpenDock article. Cite the OpenDock-NA release using its archive identifier when available."
+title: "OpenDock-NA"
+type: software
+version: "0.1.0rc1"
+authors:
+  - family-names: Hu
+    given-names: Qiuyue
+  - family-names: Wang
+    given-names: Zechen
+  - family-names: Zheng
+    given-names: Liangzhen
+preferred-citation:
+  type: article
+  title: "OpenDock: a pytorch-based open-source framework for protein–ligand docking and modelling"
+  doi: "10.1093/bioinformatics/btae628"
+  journal: Bioinformatics
+  volume: 40
+  issue: 11
+  year: 2024
+  start: btae628
+  authors:
+    - family-names: Hu
+      given-names: Qiuyue
+    - family-names: Wang
+      given-names: Zechen
+    - family-names: Meng
+      given-names: Jintao
+    - family-names: Li
+      given-names: Weifeng
+    - family-names: Guo
+      given-names: Jingjing
+    - family-names: Mu
+      given-names: Yuguang
+    - family-names: Wang
+      given-names: Sheng
+    - family-names: Zheng
+      given-names: Liangzhen
+    - family-names: Wei
+      given-names: Yanjie

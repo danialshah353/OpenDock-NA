@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opendock-na"
+version = "0.1.0rc1"
+description = "OpenDock methods for nucleic-acid–ligand docking"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=1.5", "scipy>=1.10", "scikit-learn>=1.2", "torch>=2.0"]
+
+[project.scripts]
+opendock-na = "opendock.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["opendock", "opendock.*"]
+
+[tool.setuptools.package-data]
+"opendock.data" = ["*.json"]

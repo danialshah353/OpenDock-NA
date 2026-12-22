@@ -1,0 +1,14 @@
+{
+    "radius_O": 1.5,
+    "radius_P": 1.9,
+    "radius_H": 1.0,
+    "radius_C": 1.7,
+    "radius_N": 1.65,
+    "radius_S": 1.80,
+    "born_scale_O": 0.85,
+    "born_scale_P": 0.86,
+    "born_scale_H": 0.85,
+    "born_scale_C": 0.72,
+    "born_scale_N": 0.79,
+    "born_scale_S": 0.80
+}

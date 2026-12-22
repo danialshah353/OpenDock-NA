@@ -1,0 +1,13 @@
+﻿Method,Ligand start,Top-10 success (%),Thesis figure
+Autodock Vina,Crystal-derived,37.0,3-3
+OpenDock-Vinascore,Crystal-derived,62.9,3-3
+OpenDock-Rlscore,Crystal-derived,61.8,3-3
+rDock,Crystal-derived,54.8,3-3
+RLdock,Crystal-derived,70.1,3-3
+xDock,Crystal-derived,55.0,3-3
+Autodock Vina,Randomized,24.5,3-6
+OpenDock-Vinascore,Randomized,44.1,3-6
+OpenDock-Rlscore,Randomized,43.1,3-6
+rDock,Randomized,44.6,3-6
+RLdock,Randomized,18.3,3-6
+xDock,Randomized,39.3,3-6
