@@ -3,3 +3,5 @@
 *.toml text eol=lf
 *.cff text eol=lf
 *.pdbqt text eol=lf
+*.sh text eol=lf
+manifest.csv -text

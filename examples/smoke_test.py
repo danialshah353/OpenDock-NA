@@ -7,7 +7,7 @@ import torch
 
 from opendock.core.conformation import LigandConformation, ReceptorConformation
 from opendock.scorer.RLdock_score import RLdockSF
-from opendock.scorer.vina_origin_type import VinaSF
+from opendock.scorer.vina import VinaSF
 
 
 def main():

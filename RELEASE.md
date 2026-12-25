@@ -1,12 +1,16 @@
-# Release candidate 0.1.0rc1
+# Release candidate 0.1.0rc2
+
+The CLI now selects opendock.scorer.vina.VinaSF for vina. The old CLI implementation remains available through legacy-vina. The RLDOCK-derived scorer remains available through rlscore. The CLI reports accepted moves. A fallback initial pose is not a successful search.
+
+This candidate includes the 3GCA example, benchmark driver, relative-path manifest, analysis scripts and paired restraint protocol. Full datasets and evidence archives are separate. No final recovery rates are claimed for this release.
 
 ## Author checks before public release
 
 1. Confirm the extension license and citation authors. The lab setup file declares GPL-3.0, and the parent repository uses MIT. The extension author list in CITATION.cff comes from the lab setup metadata. Add the approved license and update the authors and identifiers for the final version.
 2. Confirm the benchmark configuration mapping and the 4K1K and 3TD1 run settings. Deposit the tagged source and approved test and reproducibility data in a persistent archive. The bundled 3GCA test pair and figure source tables support the example and reporting checks.
-3. Publish the approved contents in the OpenDock-NA GitHub repository. Tag the release v0.1.0rc1 or update the version consistently before tagging. Use the public repository and archive URLs in the manuscript abstract and Section 5. Add the versioned software citation once its DOI resolves.
+3. Tag the approved release and add the public repository and archive URLs to the manuscript. Add the versioned software citation once its DOI resolves.
 
-## Preparation changes
+## Historical 0.1.0rc1 preparation and tests
 
 The release uses selected source files from the lab snapshot. Model weights, cluster logs, and scheduler scripts were excluded. Cluster paths in selected historical protocols were replaced with local input paths. The package omits two unused imports and defers the missing experimental vina_origin dependency to the optional RlscoreVinaSF class.
 

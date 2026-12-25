@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "For the parent framework, cite the published OpenDock article. Cite the OpenDock-NA release using its archive identifier when available."
 title: "OpenDock-NA"
 type: software
-version: "0.1.0rc1"
+version: "0.1.0rc2"
 authors:
   - family-names: Hu
     given-names: Qiuyue

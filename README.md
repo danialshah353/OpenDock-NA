@@ -2,6 +2,8 @@
 
 OpenDock-NA extends the OpenDock framework to nucleic-acid–ligand docking. This release candidate contains receptor and ligand representations, Vina-based and RLDOCK-derived scores, Monte Carlo sampling, and restraint scoring code.
 
+**Release candidate 0.1.0rc2.** Use `--scorer legacy-vina` for the previous CLI implementation. The default now matches the Vina scorer in the current benchmark. See [research workflows and data requirements](WORKFLOWS.md).
+
 ## Installation and example
 
 Use Python 3.10 or later in a fresh virtual environment. The distribution is named opendock-na and retains the opendock import namespace.
@@ -35,7 +37,7 @@ The command uses the recovered Monte Carlo sampler with Adam local minimization 
 - **opendock/scorer** contains Vina-based, RLDOCK-derived, and restraint scoring code.
 - **opendock/sampler** contains pose search and local minimizers.
 - **legacy_protocols** contains selected scripts for the benchmark and AlphaFold 3 case studies. See the [workflow notes](legacy_protocols/README.md) for their input and configuration requirements.
-- **paper_data** contains the manuscript figure source values and the thesis restraint-weight table.
+- **paper_data** contains historical tables from the previous release. These are not measurements from the rc2 benchmark.
 
 ## Attribution
 
