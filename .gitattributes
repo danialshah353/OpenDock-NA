@@ -7,3 +7,6 @@
 *.pdb text eol=lf
 paper_data/dataset2_series_key.csv text eol=lf
 manifest.csv -text
+paper_data/benchmark/*.csv text eol=lf
+paper_data/benchmark/*.csv.gz binary
+paper_data/benchmark/SHA256SUMS text eol=lf

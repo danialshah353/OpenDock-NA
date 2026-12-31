@@ -23,7 +23,7 @@ Dataset 2 randomized starts used AutoDock Vina maps for 3DIL in a 20 Å cube cen
 
 ## Paired recovery
 
-Use the [recount command](paired-ranking.md#recount-stored-rankings) with per-case RMSDs and ranked coordinate hashes. The public repository includes example structures, the identifier manifest and the six-method aggregate table. Per-case inputs must be supplied separately.
+Use the [benchmark data and reproduction script](../paper_data/benchmark/) to check Tables S1–S3 or the [recount command](paired-ranking.md#recount-stored-rankings) to analyze your own per-case RMSDs and ranked coordinate hashes.
 
 - **Table S1** compares OD-SASA and RL-high on identical pose sets with valid RMSDs.
 - **Table S2** also requires a valid XDock result against the same reference.

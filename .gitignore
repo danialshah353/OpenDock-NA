@@ -26,3 +26,5 @@ benchmark_inputs/
 records.csv
 models.csv
 recount/
+!paper_data/benchmark/records.csv.gz
+!paper_data/benchmark/models.csv.gz

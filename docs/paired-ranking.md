@@ -16,10 +16,10 @@ The program keeps entire residues that have an atom within 20 Å of the site cen
 
 ## Recount stored rankings
 
-The two CSVs are study inputs separate from the example and software. See [field definitions](../opendock/paired_recovery.py). The command accepts plain or gzip-compressed CSVs. `--records` supplies ordered heavy-atom RMSDs, model counts, status, reference digest and method for each dataset, PDB ID and start. `--models` supplies the coordinate digest at each rank for both OpenDock lists.
+The [benchmark directory](../paper_data/benchmark/) includes both inputs. See [field definitions](../opendock/paired_recovery.py). The command accepts plain or gzip-compressed CSVs. `--records` supplies ordered heavy-atom RMSDs, model counts, status, reference digest and method for each dataset, PDB ID and start. `--models` supplies the coordinate digest at each rank for both OpenDock lists.
 
 ~~~sh
-opendock-na-paired recount --records records.csv.gz --models models.csv.gz --out outputs/recount
+opendock-na-paired recount --records paper_data/benchmark/records.csv.gz --models paper_data/benchmark/models.csv.gz --out outputs/recount
 ~~~
 
 Use the original order for Tables S1 and S2. The recount checks pose multisets and references, counts strict RMSD < 2 Å hits among the first 1, 5 and 10 available models and computes percentiles of the paired empirical bootstrap distribution. S1 includes valid OpenDock pairs. S2 additionally requires valid XDock RMSDs for the same reference. Inspect `eligibility.csv` before reading `recovery.csv` or `intervals.csv`. `counts.csv` provides hit counts for the prefixes through rank ten.

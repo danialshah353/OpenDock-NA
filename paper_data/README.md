@@ -1,6 +1,6 @@
-# Reference data
+# Benchmark data
 
-Figure 1B summarizes six methods. For the matched comparisons in Tables S1 and S2 see the [paired-ranking guide](../docs/paired-ranking.md).
+[Download the measurements and reproduce Tables S1–S3](benchmark/README.md). The [paired-ranking guide](../docs/paired-ranking.md) explains the comparisons. Figure 1B summarizes six methods on a separate population.
 
 | File | Contents | Source |
 | --- | --- | --- |

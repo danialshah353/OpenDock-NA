@@ -16,7 +16,7 @@ OpenDock-NA extends [OpenDock](https://doi.org/10.1093/bioinformatics/btae628) t
 Use Python 3.10 or later in a virtual environment. The example runs on CPU.
 
 ```sh
-git clone --branch v0.1.3 https://github.com/danialshah353/OpenDock-NA.git
+git clone --branch v0.1.4 https://github.com/danialshah353/OpenDock-NA.git
 cd OpenDock-NA
 python -m pip install .
 python examples/paired_example.py --out outputs/paired-example
@@ -44,6 +44,16 @@ Open either PDB alongside [the RNA receptor](examples/3gca/RNA.pdbqt) to inspect
 
 For the paired search, VinaSF guides Monte Carlo sampling with local Adam minimization. Each worker clusters its poses. RL-high guides selection of up to 20 representatives from the pooled candidates. OD-SASA and RL-high then rank these representatives independently.
 
+## Reproduce the benchmark tables
+
+The [benchmark data](paper_data/benchmark/) include per-complex RMSDs, ranked pose hashes and the 3TD1 case study. From the source directory, run the following command with Python 3.10 or later. It uses the standard library and requires no docking runs.
+
+```sh
+python paper_data/benchmark/reproduce.py --out outputs/tables
+```
+
+See [recovery.csv](paper_data/benchmark/recovery.csv) for Tables S1 and S2 and [3td1.csv](paper_data/benchmark/3td1.csv) for the measurements behind Table S3.
+
 [Run the tests](docs/README.md#tests) · [Benchmark identifiers](manifest.csv) · [Figure 1B data](paper_data/README.md)
 
 ## Citation
@@ -57,6 +67,4 @@ The original OpenDock package credits Qiuyue Hu, Zechen Wang and Liangzhen Zheng
 
 ## License
 
-The [MIT License](LICENSE) covers the OpenDock-NA software and documentation. We retain the [original OpenDock notice](LICENSE-upstream-MIT).
-
-The 3GCA example and benchmark data have separate [sources and reuse terms](DATA_NOTICE.md).
+The [MIT License](LICENSE) covers the software, documentation and the project's contributions to the prepared examples and benchmark data. The original PDB structures remain available under CC0. See [data sources and reuse](DATA_NOTICE.md) and the [original OpenDock notice](LICENSE-upstream-MIT).
