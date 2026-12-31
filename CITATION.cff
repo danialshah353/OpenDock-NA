@@ -1,41 +1,54 @@
 cff-version: 1.2.0
-message: "Cite the OpenDock article and identify the OpenDock-NA version and commit used in your analysis."
-repository-code: "https://github.com/danialshah353/OpenDock-NA"
-title: "OpenDock-NA"
+message: Cite this OpenDock-NA release and the original OpenDock article. Report the version used in your analysis.
+title: OpenDock-NA
 type: software
-version: "0.1.2"
+repository-code: https://github.com/danialshah353/OpenDock-NA
+version: 0.1.3
+license: MIT
 authors:
+- family-names: Hu
+  given-names: Qiuyue
+- family-names: Danial
+  given-names: Muhammad
+- family-names: Xi
+  given-names: Wenhui
+- family-names: Wei
+  given-names: Yanjie
+references:
+- type: software
+  title: OpenDock
+  repository-code: https://github.com/guyuehuo/opendock
+  authors:
   - family-names: Hu
     given-names: Qiuyue
   - family-names: Wang
     given-names: Zechen
   - family-names: Zheng
     given-names: Liangzhen
-preferred-citation:
-  type: article
-  title: "OpenDock: a pytorch-based open-source framework for protein–ligand docking and modelling"
-  doi: "10.1093/bioinformatics/btae628"
+- type: article
+  title: 'OpenDock: a pytorch-based open-source framework for protein–ligand docking and modelling'
+  doi: 10.1093/bioinformatics/btae628
   journal: Bioinformatics
   volume: 40
   issue: 11
   year: 2024
   start: btae628
   authors:
-    - family-names: Hu
-      given-names: Qiuyue
-    - family-names: Wang
-      given-names: Zechen
-    - family-names: Meng
-      given-names: Jintao
-    - family-names: Li
-      given-names: Weifeng
-    - family-names: Guo
-      given-names: Jingjing
-    - family-names: Mu
-      given-names: Yuguang
-    - family-names: Wang
-      given-names: Sheng
-    - family-names: Zheng
-      given-names: Liangzhen
-    - family-names: Wei
-      given-names: Yanjie
+  - family-names: Hu
+    given-names: Qiuyue
+  - family-names: Wang
+    given-names: Zechen
+  - family-names: Meng
+    given-names: Jintao
+  - family-names: Li
+    given-names: Weifeng
+  - family-names: Guo
+    given-names: Jingjing
+  - family-names: Mu
+    given-names: Yuguang
+  - family-names: Wang
+    given-names: Sheng
+  - family-names: Zheng
+    given-names: Liangzhen
+  - family-names: Wei
+    given-names: Yanjie

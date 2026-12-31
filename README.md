@@ -16,7 +16,7 @@ OpenDock-NA extends [OpenDock](https://doi.org/10.1093/bioinformatics/btae628) t
 Use Python 3.10 or later in a virtual environment. The example runs on CPU.
 
 ```sh
-git clone --branch v0.1.2 https://github.com/danialshah353/OpenDock-NA.git
+git clone --branch v0.1.3 https://github.com/danialshah353/OpenDock-NA.git
 cd OpenDock-NA
 python -m pip install .
 python examples/paired_example.py --out outputs/paired-example
@@ -48,9 +48,15 @@ For the paired search, VinaSF guides Monte Carlo sampling with local Adam minimi
 
 ## Citation
 
-Report the software version and commit used in your analysis. See [CITATION.cff](CITATION.cff) for citation metadata.
+Cite the version of OpenDock-NA used in your analysis. The [citation file](CITATION.cff) lists the release creators and the parent framework separately.
+
+The original OpenDock package credits Qiuyue Hu, Zechen Wang and Liangzhen Zheng. Please also cite the methods relevant to your analysis.
 
 - Hu et al. (2024). [OpenDock](https://doi.org/10.1093/bioinformatics/btae628). *Bioinformatics*.
 - Sun et al. (2020). [RLDOCK](https://doi.org/10.1021/acs.jctc.0c00798). *Journal of Chemical Theory and Computation*.
 
-The [upstream MIT license](LICENSE-upstream-MIT) covers OpenDock. Contact the maintainers about reuse of the OpenDock-NA extension and contributed data.
+## License
+
+The [MIT License](LICENSE) covers the OpenDock-NA software and documentation. We retain the [original OpenDock notice](LICENSE-upstream-MIT).
+
+The 3GCA example and benchmark data have separate [sources and reuse terms](DATA_NOTICE.md).
