@@ -1,0 +1,53 @@
+REMARK 3GCA ligand heavy atoms from test.pdbqt. Synthetic translation demo.
+MODEL        1
+REMARK Translation in angstroms (x y z) 0 0 0
+ATOM      1  N1  PQ0 A   1      34.150  33.960  23.035  1.00  0.00           N
+ATOM      2  C2  PQ0 A   1      33.346  32.670  23.482  1.00  0.00           C
+ATOM      3  N3  PQ0 A   1      33.822  32.156  24.537  1.00  0.00           N
+ATOM      4  C4  PQ0 A   1      34.882  32.499  25.294  1.00  0.00           C
+ATOM      5  C5  PQ0 A   1      35.627  33.577  24.980  1.00  0.00           C
+ATOM      6  C6  PQ0 A   1      35.202  34.410  23.707  1.00  0.00           C
+ATOM      7  O6  PQ0 A   1      35.869  35.357  23.439  1.00  0.00           O
+ATOM      8  C7  PQ0 A   1      36.777  33.816  25.976  1.00  0.00           C
+ATOM      9  C8  PQ0 A   1      36.676  32.826  26.870  1.00  0.00           C
+ATOM     10  N9  PQ0 A   1      35.637  31.959  26.663  1.00  0.00           N
+ATOM     11  N2  PQ0 A   1      32.254  32.268  22.738  1.00  0.00           N
+ATOM     16  C10 PQ0 A   1      37.782  34.901  25.911  1.00  0.00           C
+ATOM     17  N11 PQ0 A   1      38.526  35.782  25.826  1.00  0.00           N
+TER
+ENDMDL
+MODEL        2
+REMARK Translation in angstroms (x y z) -1 0 0
+ATOM      1  N1  PQ0 A   1      33.150  33.960  23.035  1.00  0.00           N
+ATOM      2  C2  PQ0 A   1      32.346  32.670  23.482  1.00  0.00           C
+ATOM      3  N3  PQ0 A   1      32.822  32.156  24.537  1.00  0.00           N
+ATOM      4  C4  PQ0 A   1      33.882  32.499  25.294  1.00  0.00           C
+ATOM      5  C5  PQ0 A   1      34.627  33.577  24.980  1.00  0.00           C
+ATOM      6  C6  PQ0 A   1      34.202  34.410  23.707  1.00  0.00           C
+ATOM      7  O6  PQ0 A   1      34.869  35.357  23.439  1.00  0.00           O
+ATOM      8  C7  PQ0 A   1      35.777  33.816  25.976  1.00  0.00           C
+ATOM      9  C8  PQ0 A   1      35.676  32.826  26.870  1.00  0.00           C
+ATOM     10  N9  PQ0 A   1      34.637  31.959  26.663  1.00  0.00           N
+ATOM     11  N2  PQ0 A   1      31.254  32.268  22.738  1.00  0.00           N
+ATOM     16  C10 PQ0 A   1      36.782  34.901  25.911  1.00  0.00           C
+ATOM     17  N11 PQ0 A   1      37.526  35.782  25.826  1.00  0.00           N
+TER
+ENDMDL
+MODEL        3
+REMARK Translation in angstroms (x y z) 0 -1 0
+ATOM      1  N1  PQ0 A   1      34.150  32.960  23.035  1.00  0.00           N
+ATOM      2  C2  PQ0 A   1      33.346  31.670  23.482  1.00  0.00           C
+ATOM      3  N3  PQ0 A   1      33.822  31.156  24.537  1.00  0.00           N
+ATOM      4  C4  PQ0 A   1      34.882  31.499  25.294  1.00  0.00           C
+ATOM      5  C5  PQ0 A   1      35.627  32.577  24.980  1.00  0.00           C
+ATOM      6  C6  PQ0 A   1      35.202  33.410  23.707  1.00  0.00           C
+ATOM      7  O6  PQ0 A   1      35.869  34.357  23.439  1.00  0.00           O
+ATOM      8  C7  PQ0 A   1      36.777  32.816  25.976  1.00  0.00           C
+ATOM      9  C8  PQ0 A   1      36.676  31.826  26.870  1.00  0.00           C
+ATOM     10  N9  PQ0 A   1      35.637  30.959  26.663  1.00  0.00           N
+ATOM     11  N2  PQ0 A   1      32.254  31.268  22.738  1.00  0.00           N
+ATOM     16  C10 PQ0 A   1      37.782  33.901  25.911  1.00  0.00           C
+ATOM     17  N11 PQ0 A   1      38.526  34.782  25.826  1.00  0.00           N
+TER
+ENDMDL
+END

@@ -1,0 +1,28 @@
+REMARK  Name = 3GCA_ligand.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C7_8  and  C10_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  PQ0 A   1      34.150  33.960  23.035  0.00  0.00    -0.508 N 
+ATOM      2  C2  PQ0 A   1      33.346  32.670  23.482  0.00  0.00    +0.686 C 
+ATOM      3  N3  PQ0 A   1      33.822  32.156  24.537  0.00  0.00    -0.684 NA
+ATOM      4  C4  PQ0 A   1      34.882  32.499  25.294  0.00  0.00    +0.200 A 
+ATOM      5  C5  PQ0 A   1      35.627  33.577  24.980  0.00  0.00    -0.248 A 
+ATOM      6  C6  PQ0 A   1      35.202  34.410  23.707  0.00  0.00    +0.750 C 
+ATOM      7  O6  PQ0 A   1      35.869  35.357  23.439  0.00  0.00    -0.606 OA
+ATOM      8  C7  PQ0 A   1      36.777  33.816  25.976  0.00  0.00    -0.011 A 
+ATOM      9  C8  PQ0 A   1      36.676  32.826  26.870  0.00  0.00    +0.074 A 
+ATOM     10  N9  PQ0 A   1      35.637  31.959  26.663  0.00  0.00    -0.165 N 
+ATOM     11  N2  PQ0 A   1      32.254  32.268  22.738  0.00  0.00    -0.893 N 
+ATOM     12  H1  PQ0 A   1      33.851  34.458  22.209  0.00  0.00    +0.337 HD
+ATOM     13  H9  PQ0 A   1      35.385  31.160  27.227  0.00  0.00    +0.317 HD
+ATOM     14  H21 PQ0 A   1      32.403  31.327  22.404  0.00  0.00    +0.422 HD
+ATOM     15  H22 PQ0 A   1      31.426  32.294  23.315  0.00  0.00    +0.422 HD
+ENDROOT
+BRANCH   8  16
+ATOM     16  C10 PQ0 A   1      37.782  34.901  25.911  0.00  0.00    +0.265 C 
+ATOM     17  N11 PQ0 A   1      38.526  35.782  25.826  0.00  0.00    -0.359 NA
+ENDBRANCH   8  16
+TORSDOF 1

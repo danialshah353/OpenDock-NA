@@ -1,0 +1,7 @@
+Source series,Figure 1B,Divisor,Interpretation
+Autodock Vina,Vina,800,Reported aggregate
+OpenDock-Vinascore,OD-Vina,800,Separate OpenDock-VinaScore search
+OpenDock-Rlscore,OD-SASA,800,Final ranking identified from saved scores and cumulative counts
+rDock,rDock,800,Reported aggregate
+RLdock,RLDOCK,800,Reported aggregate
+xDock,XDock,800,External tool with saved rankings
